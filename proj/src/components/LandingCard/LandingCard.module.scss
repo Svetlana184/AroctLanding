@@ -1,0 +1,42 @@
+.landingCard{
+    width: 500px;
+    height: 370px;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    img{
+        width: 100%;
+        height: 100%;
+        position: absolute;
+        z-index: 2;
+        filter: brightness(80%);
+    }
+    .landingCardText{
+        width: 80%;
+        height: 20%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-evenly;
+        position: relative;
+        z-index: 10;
+        color: white;
+        margin-bottom: 4%;
+        div{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            width: 100%;
+            font-size: 16px;
+            .logoText{
+                text-transform: uppercase;
+                letter-spacing: 10px;
+                color: rgba(153, 134, 117, 1);
+            }
+        }
+        h5{
+            font-size: 18px;
+        }
+    }
+}

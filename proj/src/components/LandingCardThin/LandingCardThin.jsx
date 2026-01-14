@@ -1,13 +1,14 @@
 import React from 'react'
+import styles from './LandingCardThin.module.scss'
 
-const LandingCardThin = () => {
+const LandingCardThin = ({img, date, title}) => {
   return (
-    <div>
+    <div className={styles.landingCard}>
         <img src={img} alt="" />
-        <div>
-            <p></p>
+        <div className={styles.landingCardText}>
+            <p className={styles.logoText}>arockt</p>
             <h5>{title}</h5>
-            <p>{date}</p>
+            <p className={styles.dateText}>{date}</p>
         </div>
     </div>
   )
