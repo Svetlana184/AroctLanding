@@ -1,10 +1,11 @@
 import React from 'react'
 import styles from './Meeting.module.scss'
 import LandingArticle from '../LandingArticle/LandingArticle'
+import LandingSlider from '../LandingSlider/LandingSlider'
 
 const Meeting = () => {
   return (
-    <section className={styles.meeting}>
+    <section className={styles.meeting} id='meeting'>
         <LandingArticle
         title="Architectural"
         title2=' Innovations' 
@@ -15,6 +16,7 @@ const Meeting = () => {
         functionality, and environmentally conscious design across various domains."
         button_text="Book Your Dream House"
         />
+        <LandingSlider/>
     </section>
   )
 }

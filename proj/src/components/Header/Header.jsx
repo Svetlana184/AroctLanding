@@ -1,6 +1,4 @@
 import React from 'react'
-import LandingButton from '../LandingButton/LandingButton'
-import logo from '../../assets/logoMiniAroct.svg'
 import styles from './Header.module.scss'
 import LandingArticle from '../LandingArticle/LandingArticle'
 
@@ -23,9 +21,9 @@ const Header = () => {
                     <p>share</p>
                 </div>
                 <ul>
-                    <li>01</li>
-                    <li>02</li>
-                    <li>03</li>
+                    <li><a href="#meeting">01</a></li>
+                    <li><a href="#aboutus">02</a></li>
+                    <li><a href="#way">03</a></li>
                 </ul>
             </div>
         </div>
