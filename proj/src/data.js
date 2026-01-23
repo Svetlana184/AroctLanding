@@ -1,14 +1,26 @@
 export const ways = [
     {
         id:1,
-        pic:'../../src/assets/way1.png'
+        pic:'../../src/assets/way1.jpg'
     },
      {
         id:3,
-        pic:'../../src/assets/way2.png'
+        pic:'../../src/assets/way2.jpg'
     },
      {
         id:2,
-        pic:'../../src/assets/way3.png'
+        pic:'../../src/assets/way3.jpg'
+    },
+    {
+        id:4,
+        pic:'../../src/assets/way1.jpg'
+    },
+     {
+        id:5,
+        pic:'../../src/assets/way2.jpg'
+    },
+     {
+        id:6,
+        pic:'../../src/assets/way3.jpg'
     }
 ]

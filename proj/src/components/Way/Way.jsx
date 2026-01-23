@@ -1,14 +1,19 @@
-import React from 'react'
+import React, { useState } from 'react'
 import styles from './Way.module.scss'
 import LandingSlider2 from '../LandingSlider2/LandingSlider2'
 import logo from '../../assets/logoMiniAroct.svg'
 import LandingButton from '../LandingButton/LandingButton'
+import {ways} from '../../data.js'
 
 const Way = () => {
+  const [selectedImage, setSelectedImage] = useState(1);
+  const handleChange = (id) => {
+    setSelectedImage(id)
+  }
   return (
     <section className={styles.way} id='way'>
        <div className={styles.wayPic}>
-        Picture
+        <img src={ways.find(w => w.id === selectedImage).pic} alt="" />
        </div>
         <div className={styles.wayArt}>
           <div className={styles.textHeader}>
@@ -24,10 +29,10 @@ const Way = () => {
                       <LandingButton name="Book Your Dream House" hasArrow={true}/>
                   </div>
           </div>
-          
-           <LandingSlider2/>
-        </div>
-        
+          <div className={styles.waySlider}>
+              <LandingSlider2 onDataChange={handleChange}/>
+          </div>
+        </div> 
     </section>
   )
 }

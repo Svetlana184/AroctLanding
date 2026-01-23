@@ -41,7 +41,7 @@ const AboutUs = () => {
         </div>
         <div className={styles.vid}>
           <div className={styles.vidpic}>
-              <video width="640" height="360" autoplay loop controls>
+              <video width="640" height="360" loop controls>
                 <source src={vid} type="video/mp4"/>
                 Ваш браузер не поддерживает тег video.
               </video>

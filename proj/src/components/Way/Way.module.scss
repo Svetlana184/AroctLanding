@@ -7,21 +7,33 @@
     justify-content: space-between;
     background-color: rgba(23, 20, 17, 1);
     .wayPic{
-        width: 50%;
+        width: 45%;
         height: 100%;
+        img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
     }
     .wayArt{
         width: 50%;
-        height: 100%;
-        .textHeader{
-        width: 60%;
-        height: auto;
+        height: 90%;
         display: flex;
-        justify-content: center;
+        flex-direction: column;
+        align-self: center;
+        justify-self: center;
+        justify-content: space-around;
         align-items: center;
+        .waySlider{
+            width: 65%;
+            height: 30%;
+        }
+        .textHeader{
+            width: 65%;
+            height: 60%;
         .text{
             width: 100%;
-            height: 50%;
+            height: 100%;
             color: white;
             display: flex;
             flex-direction: column;
@@ -34,8 +46,10 @@
             h2{
                 font-size: 55px;
                 text-transform: capitalize;
+                font-family: MonsTitles;
                 span{
                     color: rgba(153, 134, 117, 1);
+                    font-family: MonsTitles;
                 }
             }
             div{

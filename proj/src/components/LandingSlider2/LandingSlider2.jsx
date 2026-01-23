@@ -3,24 +3,25 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 import 'swiper/css';
 import 'swiper/css/pagination';
 import 'swiper/css/navigation';
-import { Pagination, Navigation } from 'swiper/modules';
+import { Pagination, Navigation } from 'swiper/modules'
+import {ways} from '../../data.js'
 
 
-const LandingSlider2 = () => {
+const LandingSlider2 = ({onDataChange}) => {
+  const handleClick = (id) => {
+    onDataChange(id);
+  };
+  const slides = ways.map(w => <SwiperSlide onClick={() => handleClick(w.id)} className={styles.swiper_slide} key={w.id}><img src={w.pic} alt="" /></SwiperSlide>)
   return (
       <Swiper
         slidesPerView={3}
         centeredSlides={true}
         spaceBetween={30}
         pagination={true}
-        navigation={true}
-        modules={[Pagination, Navigation]}
-        className="mySwiper"
+        modules={[Pagination]}
+        className={styles.swiper}
       >
-        <SwiperSlide>Slide 1</SwiperSlide>
-        <SwiperSlide>Slide 2</SwiperSlide>
-        <SwiperSlide>Slide 3</SwiperSlide>
-        <SwiperSlide>Slide 4</SwiperSlide>
+        {slides}
       </Swiper>
   );
 }
