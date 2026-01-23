@@ -1,23 +1,23 @@
 .textHeader{
         width: 50%;
-        height: auto;
+        height: 70%;
         display: flex;
         justify-content: center;
         align-items: center;
         .text{
-            width: 60%;
-            height: 50%;
+            width: 55%;
+            height: 70%;
             color: white;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
             align-items: flex-start;
             p{
-                font-size: 14px;
+                font-size: 20px;
                 line-height: 21px;
             }
             h2{
-                font-size: 50px;
+                font-size: 65px;
                 text-transform: capitalize;
                 span{
                     color: rgba(153, 134, 117, 1);
@@ -40,13 +40,13 @@
 }
 
 .textHeaderLight{
-        width: 50%;
+        width: 60%;
         height: 100%;
         display: flex;
         justify-content: center;
         align-items: center;
         .text{
-            width: 60%;
+            width: 70%;
             height: 50%;
             color: black;
             display: flex;
@@ -54,7 +54,7 @@
             justify-content: space-between;
             align-items: flex-start;
             p{
-                font-size: 14px;
+                font-size: 20px;
                 line-height: 21px;
             }
             h1{

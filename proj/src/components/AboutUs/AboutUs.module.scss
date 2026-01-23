@@ -1,0 +1,63 @@
+.About{
+    width: 80%;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10vh;
+    margin-top: 10vh;
+    .vid{
+        width: 30%;
+        height: 70%;
+        .vidtext{
+            margin-left: 30px;
+            margin-top: 30px;
+            h4{
+                font-size: 30px;
+            }
+        }
+        .vidpic{
+             display: flex;
+             flex-direction: column;
+             writing-mode: vertical-rl;
+        }
+    }
+    .maintext{
+        background-color: rgba(23, 20, 17, 1);
+        color:white;
+        height: 100%;
+        width: 30%;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        h3{
+            font-size: 30px;
+        }
+        button{
+            background-color: transparent;
+            border: 1px rgba(255, 255, 255, 1) solid;
+            border-radius: 5px;
+            width: 300px;
+            height: 50px;
+            color: white;
+        }
+    }
+    .picsLeft{
+        width: auto;
+        div{
+            display: flex;
+            flex-direction: row;
+            div{
+                display: flex;
+                flex-direction: column;
+               writing-mode: vertical-rl;
+            }
+            img{
+                height: 282px;
+                width: auto;
+            }
+        }
+    }
+}

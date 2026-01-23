@@ -6,4 +6,53 @@
     align-items: center;
     justify-content: space-between;
     background-color: rgba(23, 20, 17, 1);
+    .wayPic{
+        width: 50%;
+        height: 100%;
+    }
+    .wayArt{
+        width: 50%;
+        height: 100%;
+        .textHeader{
+        width: 60%;
+        height: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        .text{
+            width: 100%;
+            height: 50%;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: flex-start;
+            p{
+                font-size: 20px;
+                line-height: 21px;
+            }
+            h2{
+                font-size: 55px;
+                text-transform: capitalize;
+                span{
+                    color: rgba(153, 134, 117, 1);
+                }
+            }
+            div{
+                display: flex;
+                flex-direction: row;
+                align-items: center;
+                h6{
+                    font-size: 20px;
+                    text-transform: uppercase;
+                    letter-spacing: 30%;
+                }
+                img{
+                    width: 20px;
+                }
+            }
+        }
 }
+    }
+}
+

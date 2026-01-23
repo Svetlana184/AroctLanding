@@ -16,7 +16,7 @@ const Contact = () => {
                 </p>
             </div>
             <form action="">
-                <input type="text" />
+                <input type="text" placeholder='       Enter your email address'/>
                 <div className={styles.contactBtn}>
                     <LandingButton name='Subscribe'/>
                 </div>
